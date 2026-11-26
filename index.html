@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        try {
+          const preference = localStorage.getItem('beifeng_workspace_theme_preference') ??
+            (localStorage.getItem('beifeng_workspace_theme') === 'dark' ? 'dark' : null);
+          if (preference === 'light' || preference === 'dark') {
+            root.dataset.theme = preference;
+            root.classList.toggle('dark', preference === 'dark');
+          }
+        } catch {
+          // Keep the site default when browser storage is unavailable.
+        }
+      })();
+    </script>
+    <style>
+      html { background-color: var(--bg-canvas, #f3eee4); }
+      html[data-theme="dark"] { color-scheme: dark; background-color: var(--bg-canvas, #13110f); }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>北风博客</title>
+    <meta
+      name="description"
+      content="北风博客：精选技术文章、B站外部视频卡片、实操教程、开源 24 帧项目展示与实用工具资源导航。"
+    />
+    <meta property="og:title" content="北风博客" />
+    <meta
+      property="og:description"
+      content="北风博客：精选技术文章、B站外部视频卡片、实操教程、开源 24 帧项目展示与实用工具资源导航。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased selection:bg-[var(--accent)]/15 selection:text-[var(--accent)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

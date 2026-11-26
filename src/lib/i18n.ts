@@ -1,0 +1,361 @@
+import type { WorkspaceLang } from './workspaceContext';
+
+export const UI_TEXT = {
+  zh: {
+    siteName: '北风博客',
+    rootDrive: '北风博客',
+    creatorBadge: '博客作者 · UID 公开示例',
+    creatorName: '博客作者',
+    creatorBioFallback: '恰似用星空煮酒，醉了满河星辰 ✨',
+    heroKicker: '博客作者 · UID 公开示例',
+    heroTitleFallback: '恰似用星空煮酒，醉了满河星辰',
+    heroIntroFallback: '写点文字，做点有趣的小工具 ✨',
+    quickAccess: '快速入口',
+    foldersSection: '栏目导航',
+    projectsShortcut: '相关项目',
+    rootTab: '首页',
+    homeNav: '首页',
+    articlesNav: '文章',
+    projectsNav: '项目',
+    toolsNav: '项目',
+    resourcesNav: '资源',
+    friendsNav: '友链',
+    articlesTab: '文章',
+    videosTab: '视频',
+    tutorialsTab: '教程',
+    projectsTab: '项目',
+    resourcesTab: '资源',
+    friendsTab: '友链',
+    aboutNav: '关于',
+    contactNav: 'QQ群',
+    adminNav: '后台配置',
+    backToExplorer: '返回博客',
+    searchPlaceholder: '搜索文章或项目...',
+    searchShort: '搜索',
+    viewGrid: '卡片',
+    viewDetails: '列表',
+    previewPane: '预览',
+    previewHint: '点击预览查看详情。',
+    itemsCount: (n: number) => `共 ${n} 篇`,
+    itemsUnit: (n: number) => `${n} 篇`,
+    colName: '名称',
+    colCategory: '分类',
+    colType: '类型',
+    colDate: '日期',
+    colAction: '操作',
+    openBtn: '打开',
+    readArticle: '阅读全文',
+    quickPreview: '预览',
+    feishuDoc: '飞书原文',
+    viewOnBili: '前往 B站',
+    viewDetail: '详情',
+    readSteps: '查看教程',
+    visitSite: '访问官网',
+    showcaseOnly: '仅展示 · 不提供下载',
+    foldersHeading: '栏目',
+    recentFilesHeading: '最新文章',
+    pinnedArticlesHeading: '精选文章',
+    pinnedProjectsHeading: '个人项目',
+    pinnedVideosHeading: 'B站视频',
+    viewAllFolder: '全部',
+    allCategory: '全部',
+    filterBtn: '筛选',
+    emptyFolder: '暂无内容。',
+    resetFilter: '重置',
+    loading: '加载中...',
+    backAction: '后退',
+    forwardAction: '前进',
+    upAction: '上级',
+    toggleSidebar: '侧边栏',
+    lightMode: '浅色',
+    darkMode: '深色',
+    biliChannel: 'B站主页',
+    feishuSpace: '飞书文档',
+    configFeishu: '配置飞书',
+    statusBarHint: '',
+    statusSummary: (path: string, total: number) => `${path} · ${total}`,
+    contactTitle: '交流与联系',
+    qqLabel: 'QQ 群',
+    copyBtn: '复制',
+    copiedBtn: '已复制',
+    emailLabel: '邮箱',
+    searchModalTitle: '站内检索',
+    searchModalDesc: '搜索站内文章与项目。',
+    searchInputPlaceholder: '输入关键词...',
+    searchSubmit: '搜索',
+    stepsCount: (n: number) => `${n} 步`,
+    notFoundTitle: '页面走丢啦',
+    notFoundDesc: '这里还没有内容，回首页看看吧。',
+    backHome: '回到首页',
+    toolsTitle: '个人项目',
+    toolsSubtitle: '亲手做着玩的小作品。',
+    projectsTitle: '个人项目',
+    projectsSubtitle: '亲手做着玩的小作品。',
+    articlesSubtitle: '日常随笔与创作记录',
+    videosSubtitle: '来自 B站「博客作者」的视频动态。',
+    tutorialsSubtitle: '一步一步慢慢来。',
+    resourcesSubtitle: '好用的小玩意儿与链接。',
+    friendsTitle: '友链',
+    friendsSubtitle: '常去串门的可爱小站们 ✨',
+    applyFriendTitle: '来串门吗',
+    applyFriendDesc: '欢迎交换友链，复制名片在 QQ 群里拍拍我就好。',
+    copyMySite: '复制小站名片',
+    backToDir: (name: string) => `返回${name}`,
+    searchDrawerTitle: '模糊匹配搜索',
+    searchDrawerEmpty: '没有找到匹配的卡片，试试换个关键词～',
+    searchViewAllPage: '回车进入完整搜索页',
+    searchAllTypes: '全部',
+  },
+  en: {
+    siteName: 'Beifeng Blog',
+    rootDrive: 'Beifeng Blog',
+    creatorBadge: 'Blog Author · UID 公开示例',
+    creatorName: 'Blog Author',
+    creatorBioFallback: 'Brewing starlight into cozy stories ✨',
+    heroKicker: 'Blog Author · UID 公开示例',
+    heroTitleFallback: 'Brewing Starlight into Stories & Tools',
+    heroIntroFallback: 'Tiny notes, fun tools & starry nights ✨',
+    quickAccess: 'Quick Links',
+    foldersSection: 'Sections',
+    projectsShortcut: 'Projects',
+    rootTab: 'Home',
+    homeNav: 'Home',
+    articlesNav: 'Articles',
+    projectsNav: 'Projects',
+    toolsNav: 'Projects',
+    resourcesNav: 'Resources',
+    friendsNav: 'Friends',
+    articlesTab: 'Articles',
+    videosTab: 'Videos',
+    tutorialsTab: 'Tutorials',
+    projectsTab: 'Projects',
+    resourcesTab: 'Resources',
+    friendsTab: 'Friends',
+    aboutNav: 'About',
+    contactNav: 'QQ Group',
+    adminNav: 'Admin',
+    backToExplorer: 'Back to Blog',
+    searchPlaceholder: 'Search posts or projects...',
+    searchShort: 'Search',
+    viewGrid: 'Grid',
+    viewDetails: 'List',
+    previewPane: 'Preview',
+    previewHint: 'Select an item to preview.',
+    itemsCount: (n: number) => `${n} posts`,
+    itemsUnit: (n: number) => `${n}`,
+    colName: 'Title',
+    colCategory: 'Category',
+    colType: 'Type',
+    colDate: 'Date',
+    colAction: 'Action',
+    openBtn: 'Open',
+    readArticle: 'Read',
+    quickPreview: 'Preview',
+    feishuDoc: 'Feishu',
+    viewOnBili: 'Bilibili',
+    viewDetail: 'Details',
+    readSteps: 'Guide',
+    visitSite: 'Visit Site',
+    showcaseOnly: 'Showcase Only',
+    foldersHeading: 'Sections',
+    recentFilesHeading: 'Latest Posts',
+    pinnedArticlesHeading: 'Featured Posts',
+    pinnedProjectsHeading: 'Projects',
+    pinnedVideosHeading: 'Videos',
+    viewAllFolder: 'All',
+    allCategory: 'All',
+    filterBtn: 'Filter',
+    emptyFolder: 'No content yet.',
+    resetFilter: 'Reset',
+    loading: 'Loading...',
+    backAction: 'Back',
+    forwardAction: 'Forward',
+    upAction: 'Up',
+    toggleSidebar: 'Sidebar',
+    lightMode: 'Light',
+    darkMode: 'Dark',
+    biliChannel: 'Bilibili',
+    feishuSpace: 'Feishu',
+    configFeishu: 'Feishu',
+    statusBarHint: '',
+    statusSummary: (path: string, total: number) => `${path} · ${total}`,
+    contactTitle: 'Contact',
+    qqLabel: 'QQ Group',
+    copyBtn: 'Copy',
+    copiedBtn: 'Copied',
+    emailLabel: 'Email',
+    searchModalTitle: 'Search',
+    searchModalDesc: 'Search posts and projects.',
+    searchInputPlaceholder: 'Search keywords...',
+    searchSubmit: 'Search',
+    stepsCount: (n: number) => `${n} steps`,
+    notFoundTitle: 'Not Found',
+    notFoundDesc: 'Nothing here. Head back to Home.',
+    backHome: 'Back Home',
+    toolsTitle: 'Projects',
+    toolsSubtitle: 'Handcrafted tools & creative toys.',
+    projectsTitle: 'Projects',
+    projectsSubtitle: 'Handcrafted tools & creative toys.',
+    articlesSubtitle: 'Notes & essays.',
+    videosSubtitle: 'Bilibili creator videos.',
+    tutorialsSubtitle: 'Step-by-step guides.',
+    resourcesSubtitle: 'Tools & links.',
+    friendsTitle: 'Friends',
+    friendsSubtitle: 'Fellow blogs and creators.',
+    applyFriendTitle: 'Exchange Links',
+    applyFriendDesc: 'Copy site details below and reach out via QQ.',
+    copyMySite: 'Copy Info',
+    backToDir: (name: string) => `Back to ${name}`,
+    searchDrawerTitle: 'Fuzzy Search',
+    searchDrawerEmpty: 'No matching cards found. Try another keyword.',
+    searchViewAllPage: 'Open full search page',
+    searchAllTypes: 'All',
+  },
+} as const;
+
+const EN_ITEM_TRANSLATIONS: Record<
+  string,
+  { title: string; summary: string; category?: string; meta?: string }
+> = {
+  'gribo-ai-comic-workflow-notes': {
+    title: 'Gribo & High-Throughput AI Comic Storyboard Pipeline',
+    summary:
+      'Breaking raw story ideas into consistent multi-panel storyboard pipelines built from Gribo workflows.',
+    category: 'AI Workflow',
+  },
+  'grid-storyboard-consistency-prompt-guide': {
+    title: '25-Grid & 9-Grid Multi-Angle Consistency Prompting Guide',
+    summary:
+      'Structured JSON prompts and camera-angle anchoring tips for NanoBanana Pro multi-panel outputs.',
+    category: 'Prompt Engineering',
+  },
+  'open-source-24zhen-overview': {
+    title: '24zhen (example.com): From One Idea to Ordered Storyboards',
+    summary:
+      'Overview of the 24zhen AI script & storyboard prompt helper. Showcase & official portal link only.',
+    category: 'Project Note',
+  },
+  'explorer-style-blog-architecture': {
+    title: 'Crafting an Anime-Inspired Personal Blog & Workflow Hub',
+    summary:
+      'Organizing articles, Bilibili videos, tutorials, tools, and friend links into a clean personal journal.',
+    category: 'Site Notes',
+  },
+  '25-grid-prompt-setup-tutorial': {
+    title: '25-Grid AI Comic Storyboard Prompt Configuration Tutorial',
+    summary:
+      'Step-by-step guide to character anchoring, multi-panel camera ordering, and prompt export.',
+    category: 'Tutorial',
+  },
+  '540-grid-ai-comic-pipeline': {
+    title: '540-Grid Batch Storyboard Generation in 9 Minutes for AI Comics',
+    summary:
+      'Practical workflow walkthrough showing rapid multi-panel consistency and high-throughput generation.',
+    category: 'AI Comic Demo',
+  },
+  '25-grid-consistency-prompts-demo': {
+    title: '25-Grid & 9-Grid Camera Consistency Prompting Live Demo',
+    summary:
+      'Hands-on Bilibili breakdown using NanoBanana Pro and structured multi-angle prompt templates.',
+    category: 'Prompt Demo',
+  },
+  'gribo-workflow-walkthrough': {
+    title: 'Gribo Workflow: Script Splitting to Storyboard Sequencing',
+    summary:
+      'Daily workflow tour covering storyboard linking, prompt presets, and video generation prep.',
+    category: 'Tool Demo',
+  },
+  '25-grid-prompt-setup-guide': {
+    title: '25-Grid AI Comic Storyboard Prompt Configuration Steps',
+    summary:
+      '3-step workflow covering character anchoring, multi-panel camera matrix, and prompt export.',
+    category: 'Workflow Guide',
+  },
+  'admin-bilibili-feishu-sync-guide': {
+    title: 'Binding Bilibili BV Links & Feishu Docs in Beifeng Admin',
+    summary:
+      '3-step guide to linking Feishu knowledge bases and exact Bilibili BV video URLs from the admin workspace.',
+    category: 'Site Guide',
+  },
+  gribo: {
+    title: 'Gribo AI Comic Studio',
+    summary:
+      'High-throughput AI comic & storyboard workflow toolkit co-developed by Blog Author.',
+    category: 'In-Progress Tool',
+  },
+  '24zhen': {
+    title: '24zhen Open-Source Storyboard Tool',
+    summary:
+      'Turn one idea into structured scripts, ordered storyboard frames, and video prompts (showcase only).',
+    category: 'Open Source',
+  },
+};
+
+const EN_RESOURCE_TRANSLATIONS: Record<
+  string,
+  { name: string; summary: string; category: string; btn: string }
+> = {
+  'res-1': {
+    name: 'Blog Author · Bilibili Video Space',
+    summary: 'Watch all 23 AI comic, Gribo, and multi-grid storyboard workflow videos.',
+    category: 'Video Channel',
+    btn: 'Open Bilibili',
+  },
+  'res-2': {
+    name: '24zhen Official Portal (example.com)',
+    summary: 'AI script & sequential storyboard prompt tool showcase (external portal only).',
+    category: 'Project Portal',
+    btn: 'Visit example.com',
+  },
+  'res-3': {
+    name: 'Feishu Knowledge Base Entry',
+    summary: 'External Feishu docs & prompt tables directory (configurable in Admin Settings).',
+    category: 'Feishu Docs',
+    btn: 'Open Feishu',
+  },
+  'res-4': {
+    name: 'FFmpeg Documentation',
+    summary: 'Essential CLI references for frame extraction and grid compositing.',
+    category: 'Dev Docs',
+    btn: 'Read Docs',
+  },
+};
+
+export function localizeContent(
+  slug: string,
+  zhTitle: string,
+  zhSummary: string,
+  zhCategory: string,
+  lang: WorkspaceLang
+) {
+  if (lang === 'zh') {
+    return { title: zhTitle, summary: zhSummary, category: zhCategory };
+  }
+  const hit = EN_ITEM_TRANSLATIONS[slug];
+  if (hit) {
+    return {
+      title: hit.title,
+      summary: hit.summary,
+      category: hit.category || zhCategory,
+    };
+  }
+  return { title: zhTitle, summary: zhSummary, category: zhCategory };
+}
+
+export function localizeResource(
+  id: string,
+  zhName: string,
+  zhSummary: string,
+  zhCategory: string,
+  zhBtn: string,
+  lang: WorkspaceLang
+) {
+  if (lang === 'zh') {
+    return { name: zhName, summary: zhSummary, category: zhCategory, btn: zhBtn };
+  }
+  const hit = EN_RESOURCE_TRANSLATIONS[id];
+  if (hit) {
+    return hit;
+  }
+  return { name: zhName, summary: zhSummary, category: zhCategory, btn: zhBtn };
+}

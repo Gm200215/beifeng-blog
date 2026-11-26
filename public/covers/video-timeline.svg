@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="tlBg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131210"/>
+      <stop offset="100%" stop-color="#221C17"/>
+    </linearGradient>
+    <linearGradient id="waveWarm" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C45D27" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#E8823A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E59A3C" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#tlBg)"/>
+  <path d="M0 360C220 260 360 440 600 320C840 200 980 390 1200 290" stroke="url(#waveWarm)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M0 410C260 320 420 480 650 360C880 240 1020 420 1200 340" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="2" stroke-linecap="round"/>
+  <rect x="180" y="150" width="840" height="375" rx="14" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5" fill="#141311" fill-opacity="0.6"/>
+  <rect x="240" y="235" width="380" height="24" rx="12" fill="#C45D27" fill-opacity="0.88"/>
+  <rect x="330" y="285" width="540" height="24" rx="12" fill="#E8823A" fill-opacity="0.48"/>
+  <rect x="240" y="335" width="460" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="420" y="385" width="480" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.09"/>
+  <line x1="590" y1="190" x2="590" y2="480" stroke="#F5C27D" stroke-width="2.5"/>
+  <circle cx="590" cy="190" r="7" fill="#FFFFFF"/>
+</svg>

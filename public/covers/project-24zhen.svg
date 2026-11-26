@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg24" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121110"/>
+      <stop offset="100%" stop-color="#1F1B18"/>
+    </linearGradient>
+    <radialGradient id="glow24" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C45D27" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C45D27" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg24)"/>
+  <circle cx="600" cy="337" r="340" fill="url(#glow24)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="168" x2="1200" y2="168"/>
+    <line x1="0" y1="507" x2="1200" y2="507"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+  <rect x="210" y="135" width="780" height="405" rx="16" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" fill="#141311" fill-opacity="0.75"/>
+  <circle cx="600" cy="337" r="136" stroke="#E8823A" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="600" cy="337" r="96" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="526" y="276" width="148" height="122" rx="10" fill="#C45D27" fill-opacity="0.22" stroke="#E8823A" stroke-width="2"/>
+  <text x="600" y="352" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="54" font-weight="700" letter-spacing="4">24F</text>
+  <text x="600" y="382" text-anchor="middle" fill="#F5C27D" font-family="monospace" font-size="15" letter-spacing="4">PROJECT DEMO</text>
+</svg>
